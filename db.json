@@ -1,0 +1,73 @@
+{
+  "clients": [
+    {
+      "id": 1,
+      "userName": "User",
+      "password": "password"
+    },
+    {
+      "id": 2,
+      "userName": "User2",
+      "password": "password2"
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "userName": "User3",
+      "password": "password3",
+      "region": "Asia"
+    },
+    {
+      "id": 2,
+      "userName": "User4",
+      "password": "password4",
+      "region": "Asia"
+    },
+    {
+      "id": "f5e0",
+      "userName": "User5",
+      "password": "password5",
+      "region": "Asia"
+    },
+    {
+      "id": "a840",
+      "userName": "User6",
+      "password": "password6",
+      "region": "Asia"
+    }
+  ],
+
+  "hero": {
+    "badge": "Powered by Regional Data",
+    "title": "Optimize Wind Energy Generation by Region",
+    "subtitle": "Use advanced regional data and interactive maps to find the best locations for wind turbine installation. Maximize energy efficiency and profitability with data-driven insights."
+  },
+
+  "features": {
+    "title": "Platform Features",
+    "subtitle": "Everything you need to optimize wind energy generation and trading",
+    "items": [
+      {
+        "icon": "pin",
+        "title": "Regional Analysis",
+        "desc": "Interactive maps with real-time wind speed data and energy potential for any region."
+      },
+      {
+        "icon": "turbine",
+        "title": "Turbine Placement",
+        "desc": "AI-powered recommendations for optimal wind turbine locations in your chosen area."
+      },
+      {
+        "icon": "chart",
+        "title": "Profit Forecasting",
+        "desc": "Detailed profit projections based on wind patterns, energy prices, and efficiency data."
+      },
+      {
+        "icon": "energy",
+        "title": "Energy Trading",
+        "desc": "Buy, sell, and convert energy seamlessly with our integrated trading platform."
+      }
+    ]
+  }
+}
